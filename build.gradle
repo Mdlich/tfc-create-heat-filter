@@ -1,0 +1,54 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.30'
+}
+
+group = 'local.tfccreateheatfilter'
+version = '0.1.1'
+
+base {
+    archivesName = 'tfc-create-heat-filter'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+}
+
+repositories {
+    maven {
+        name = 'CurseMaven'
+        url = 'https://cursemaven.com'
+        content {
+            includeGroup 'curse.maven'
+        }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.13'
+
+    implementation fg.deobf('curse.maven:create-328085:7178761')
+    implementation fg.deobf('curse.maven:terrafirmacraft-302973:7730077')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title': 'TFC Create Heat Filter',
+            'Specification-Vendor': 'local',
+            'Specification-Version': '1',
+            'Implementation-Title': project.name,
+            'Implementation-Version': project.version,
+            'Implementation-Vendor': 'local'
+        ])
+    }
+}

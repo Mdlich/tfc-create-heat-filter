@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="tfc_create_heat_filter"
+version="${file.jarVersion}"
+displayName="TFC Create Heat Filter"
+description='''Adds TerraFirmaCraft heat-band attributes to Create attribute filters.'''
+
+[[dependencies.tfc_create_heat_filter]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.13,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tfc_create_heat_filter]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tfc_create_heat_filter]]
+modId="create"
+mandatory=true
+versionRange="[6.0.8,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.tfc_create_heat_filter]]
+modId="tfc"
+mandatory=true
+versionRange="[3.2.21,)"
+ordering="AFTER"
+side="BOTH"

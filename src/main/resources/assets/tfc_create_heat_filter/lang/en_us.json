@@ -1,0 +1,6 @@
+{
+  "tfc_create_heat_filter.item_attributes.heat_band": "TFC heat is %s",
+  "tfc_create_heat_filter.item_attributes.heat_band.inverted": "TFC heat is not %s",
+  "tfc_create_heat_filter.item_attributes.heat_at_least": "TFC heat is at least %s",
+  "tfc_create_heat_filter.item_attributes.heat_at_least.inverted": "TFC heat is below %s"
+}
